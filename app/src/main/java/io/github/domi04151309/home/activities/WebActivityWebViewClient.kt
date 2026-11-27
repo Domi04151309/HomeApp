@@ -143,7 +143,7 @@ class WebActivityWebViewClient(
         request: WebResourceRequest,
         error: WebResourceError,
     ) {
-        if (request.url.toString() != view.url) {
+        if (!request.isForMainFrame) {
             return
         }
 
